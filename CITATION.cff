@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or open supplemental dataset in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version."
+title: "Supersonic-Wing-Optimization-Supplements: Airfoil Camber Reconstruction Scripts and Open Tabular Datasets"
+type: software
+authors:
+  - family-names: "Deekshit"
+    given-names: "M Sai"
+    email: "deekshu674@gmail.com"
+    affiliation: "Department of Aeronautical Engineering, MVJ College of Engineering, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0009-6354-6872"
+repository-code: "https://github.com/m-sai-deekshit/Supersonic-Wing-Optimization-Supplements"
+url: "https://github.com/m-sai-deekshit/Supersonic-Wing-Optimization-Supplements"
+abstract: >-
+  Open Python post-processing, G1 circular-envelope leading-edge camber reconstruction
+  scripts, and tabular supplemental Excel datasets supporting multi-constraint supersonic
+  delta-wing aerodynamic optimization studies. Legacy third-party FORTRAN source code
+  (Gupta, 1988) is intentionally excluded for copyright compliance and cited separately.
+keywords: ["supersonic wing optimization", "delta wing", "airfoil reconstruction", "supplemental dataset"]
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"

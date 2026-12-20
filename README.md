@@ -31,7 +31,7 @@ pip install numpy scipy matplotlib openpyxl
 
 If you use this software or dataset in academic research, engineering analysis, publications or derivative computational studies, please acknowledge the original software and cite the appropriate version.
 
-- **APA:** Deekshit, M. S. (2026). *Supersonic-Wing-Optimization-Supplements* (Version 1.0.0). GitHub. https://github.com/m-sai-deekshit/Supersonic-Wing-Optimization-Supplements (ORCID: https://orcid.org/0009-0009-6354-6872)
+- **APA:** Deekshit, M. S. (2026). *Supersonic-Wing-Optimization-Supplements* (Version 1.0.0). GitHub. https://github.com/deekshu674-creator/Supersonic-Wing-Optimization-Supplements (ORCID: https://orcid.org/0009-0009-6354-6872)
 - **Underlying Legacy Method Reference:** Gupta, S. C. (1988). *OPSGER: Computer code for multi-constraint wing optimization.* Journal of Aircraft, 25(8), 760–762. https://doi.org/10.2514/3.45656
 
 ## Research Applications and External Acknowledgements

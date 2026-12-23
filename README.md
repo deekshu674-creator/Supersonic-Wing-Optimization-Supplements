@@ -4,6 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--6354--6872-A6CE39.svg)](https://orcid.org/0009-0009-6354-6872)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25559832.svg)](https://doi.org/10.5281/zenodo.25559832)
 
 Open-access Python post-processing scripts (cubic-spline camber integration, $G^1$-continuous circular-family leading-edge nose closure onto NACA 0009 thickness, and engineering workflow visualization) paired with the 19 extracted tabular Excel worksheets accompanying multi-constraint supersonic delta-wing optimization manuscripts.
 

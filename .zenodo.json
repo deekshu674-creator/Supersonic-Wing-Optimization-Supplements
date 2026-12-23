@@ -1,9 +1,9 @@
 {
   "title": "Supersonic-Wing-Optimization-Supplements: Airfoil Camber Reconstruction Scripts and Open Tabular Datasets",
-  "upload_type": "dataset",
-  "version": "1.0.0",
-  "publication_date": "2026-12-14",
-  "license": "MIT",
+  "upload_type": "software",
+  "version": "1.0.1",
+  "publication_date": "2026-12-23",
+  "license": "mit",
   "description": "Open Python camber-reconstruction/post-processing scripts and 19 tabular supplemental Excel datasets accompanying multi-constraint supersonic wing optimization manuscripts. Excludes third-party legacy FORTRAN solver source code.",
   "creators": [
     {
@@ -12,5 +12,10 @@
       "orcid": "0009-0009-6354-6872"
     }
   ],
-  "keywords": ["supersonic wing optimization", "aerodynamics", "supplemental data", "airfoil geometry"]
+  "keywords": [
+    "supersonic wing optimization",
+    "aerodynamics",
+    "supplemental data",
+    "airfoil geometry"
+  ]
 }

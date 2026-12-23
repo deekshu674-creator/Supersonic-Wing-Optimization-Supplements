@@ -17,5 +17,5 @@ abstract: >-
   (Gupta, 1988) is intentionally excluded for copyright compliance and cited separately.
 keywords: ["supersonic wing optimization", "delta wing", "airfoil reconstruction", "supplemental dataset"]
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-14"
+version: "1.0.1"
+date-released: "2026-12-23"
